@@ -1,0 +1,16 @@
+{% assign limit = include.limit | default: 1000 %}
+<ul class="post-list">
+  {% for post in site.posts limit: limit %}
+  <li class="card">
+    <div class="meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      {% if post.category %}<span class="pill">{{ post.category }}</span>{% endif %}
+    </div>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    {% if post.summary %}<p>{{ post.summary }}</p>{% else %}<p>{{ post.excerpt | strip_html | truncate: 160 }}</p>{% endif %}
+    <p class="meta">{% for tag in post.tags %}<span class="tag">#{{ tag }}</span>{% endfor %}</p>
+  </li>
+  {% else %}
+  <li class="card"><p>No posts yet.</p></li>
+  {% endfor %}
+</ul>

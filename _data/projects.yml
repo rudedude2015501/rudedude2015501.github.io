@@ -1,0 +1,16 @@
+# status: active | planned | done
+- name: Example Project One
+  status: active
+  summary: One or two sentences on what this is and why you're building it.
+  stack: [Tool A, Tool B]
+  link: https://github.com/USERNAME/project-one
+  updates:
+    - date: 2026-12-08
+      note: Short progress note, newest first.
+    - date: 2026-12-01
+      note: Started the project and set up the environment.
+
+- name: Example Project Two
+  status: planned
+  summary: Something you intend to start soon.
+  stack: [Tool C]
