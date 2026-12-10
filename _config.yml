@@ -1,6 +1,6 @@
 # ---- Site settings ----
-title: Your Name
-author: Your Name
+title: Rudy
+author: Rudy
 description: One sentence about who you are and what you're building.
 url: "https://USERNAME.github.io"   # your GitHub Pages URL (no trailing slash)
 baseurl: ""                         # "" for USERNAME.github.io repos; "/repo-name" for project repos
