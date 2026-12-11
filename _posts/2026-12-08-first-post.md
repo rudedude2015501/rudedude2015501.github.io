@@ -17,5 +17,5 @@ Welcome. I'll use this space to document what I'm working on.
 
 ```bash
 # code blocks are styled for the dark theme
-echo "hello world"
+echo "hello mom"
 ```

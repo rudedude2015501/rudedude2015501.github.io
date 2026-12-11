@@ -1,8 +1,8 @@
 # ---- Site settings ----
-title: Rudy
+title: Welcome!
 author: Rudy
-description: One sentence about who you are and what you're building.
-url: "https://USERNAME.github.io"   # your GitHub Pages URL (no trailing slash)
+description: Building a safe and secure new world
+url: "https://rudedude2015501.github.io"   # your GitHub Pages URL (no trailing slash)
 baseurl: ""                         # "" for USERNAME.github.io repos; "/repo-name" for project repos
 
 # ---- Build settings ----
@@ -37,6 +37,6 @@ nav:
     url: /projects/
 
 # ---- Social links (delete any you don't want) ----
-github: USERNAME
-linkedin: USERNAME
-email: you@example.com
+github: rudedude2015501
+linkedin: rudy
+email: rudychavez.work@gmail.com
